@@ -2,7 +2,7 @@
 2. Change directory into your project dir.
 3. **Add config/ to your .gitignore**
 3. Make the additions to the Gemfile (see below for copy/pastable)
-4. *Run* `bundle config local.active-fedora /quod-dev/dev/grosscol/active-fedora`
+4. `bundle config local.active-fedora /quod-dev/dev/grosscol/active-fedora`
 4. Run `bundle install --path=.bundle`
 5. Run `rails generate hydra:install` 
 6. Configure solr.yml, fedora.yml, and umich.yml.
