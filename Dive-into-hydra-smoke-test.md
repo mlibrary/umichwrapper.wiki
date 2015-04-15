@@ -1,12 +1,12 @@
-1. Use `rails new <project name> --skip-bundle` otherwise you'll be prompted for you sudo pw 
-2. Change directory into your project dir.
+1. Run `rails new <project name> --skip-bundle` otherwise you'll be prompted for you sudo pw 
+2. Change directory into your project directory.
 3. **Add config/ to your .gitignore**
 3. Make the additions to the Gemfile (see below for copy/pastable)
 4. `bundle config local.active-fedora /quod-dev/dev/grosscol/active-fedora`
-4. Run `bundle install --path=.bundle`
-5. Run `rails generate hydra:install` 
+4. `bundle install --path=.bundle`
+5. `rails generate hydra:install` 
 6. Configure solr.yml, fedora.yml, and umich.yml.
-7. Run `bundle package --all` for warbler's sake.
+7. `bundle package --all` for warbler's sake.
 
 Gemfile:
 ```gemfile
