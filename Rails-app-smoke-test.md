@@ -2,7 +2,7 @@
 
 2) Change directory into your new project `cd myproject`
 
-3) **Add config/ to .gitignore**
+3) **Add /config to .gitignore**
 
 4) Adding the UMichwrapper github repo to your rails project's Gemfile and using bundle install should make the umich tasks available to rake:
 ```
