@@ -2,7 +2,7 @@
 2. Change directory into your project dir.
 3. **Add config/ to your .gitignore**
 3. Make the additions to the Gemfile (see below for copy/pastable)
-4. *
+4. *Run* `bundle config local.active-fedora /quod-dev/dev/grosscol/active-fedora`
 4. Run `bundle install --path=.bundle`
 5. Run `rails generate hydra:install` 
 6. Configure solr.yml, fedora.yml, and umich.yml.
@@ -18,6 +18,9 @@ gem 'slop', '< 4.0'
 # UMichwrapper
 gem 'umichwrapper', github: 'mlibrary/umichwrapper', branch: 'master'
 gem 'jruby-openssl'
+
+# Active Fedora hack
+gem 'active-fedora', github: 'projecthydra/active_fedora', branch: 'issue739'
 
 # Preemptively require gems so that rails generate hydra:install will complete.
 #   This is a vendorized gems issue with Bundle.with_clean_env
