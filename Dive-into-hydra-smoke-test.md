@@ -22,6 +22,9 @@ gem 'jruby-openssl'
 # Active Fedora hack
 gem 'active-fedora', github: 'projecthydra/active_fedora', branch: 'issue_734'
 
+# rdf-tabular hack
+gem 'rdf-tabular', '0.0.1'
+
 # Preemptively require gems so that rails generate hydra:install will complete.
 #   This is a vendorized gems issue with Bundle.with_clean_env
 gem 'orm_adapter'
