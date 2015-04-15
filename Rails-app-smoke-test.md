@@ -14,8 +14,7 @@ gem 'umichwrapper', github: 'mlibrary/umichwrapper', branch: 'master'
 6) Run bundle package `bundle package --all` to allow warbler to package all the requirements.
 (Verify umich tasks are available with `bundle exec rake --tasks`)
 
-7) Create config/umich.yml as detailed below.
-Minmally, you will need to specify the tomcat_pwd under the development group.
+7) Create config/umich.yml.
 ```yaml
 development:
   tomcat_pwd: HereComesThe401_You_Need_To_Change_This!
