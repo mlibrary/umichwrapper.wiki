@@ -1,6 +1,6 @@
 1. Run `rails new <project name> --skip-bundle` otherwise you'll be prompted for you sudo pw 
 2. Change directory into your project directory.
-3. **Add config/ to your .gitignore**
+3. **Add /config to your .gitignore**
 3. Make the additions to the Gemfile (see below for copy/pastable)
 4. `bundle config local.active-fedora /quod-dev/dev/grosscol/active-fedora`
 4. `bundle install --path=.bundle`
