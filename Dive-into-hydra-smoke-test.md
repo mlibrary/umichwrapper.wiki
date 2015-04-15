@@ -41,7 +41,7 @@ development:
 ```
 solr.yml
 ```
-# This is a sample config file that points to a solr server for each environment
+# This is a sample config file that points to a solr core
 development:
   url: http://localhost:8080/tomcat/quod-dev/solr-hydra/uniquename-dev
 ```
