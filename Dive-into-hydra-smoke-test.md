@@ -48,8 +48,4 @@ solr.yml
 development:
   url: http://localhost:8080/tomcat/quod-dev/solr-hydra/uniquename-dev
 ```
-umich.yml
-```
-development:
- tomcat_pwd:  HereComesThe401_You_Need_To_Change_This!
-```
+
