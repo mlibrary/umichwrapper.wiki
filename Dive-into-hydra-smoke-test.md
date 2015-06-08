@@ -13,6 +13,8 @@
 
 Gemfile:
 ```gemfile
+# Primary Hydra Dependency
+gem 'hydra', '9.0.0'
 
 # UMichwrapper
 gem 'umichwrapper', github: 'mlibrary/umichwrapper', branch: 'master'
