@@ -4,7 +4,7 @@
 4. Make the additions to the Gemfile (see below for copy/pastable)
 5. `bundle install --path=.bundle`
 6. `rails generate hydra:install` 
-7. Configure solr.yml, fedora.yml, and umich.yml.
+7. Configure solr.yml and fedora.yml
 8. `bundle exec rake umich:setup`
 9. Start a rails server on the port appropriate for your vhost.  (Until we move to unix sockets)
 
