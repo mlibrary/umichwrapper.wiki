@@ -20,7 +20,7 @@ gem 'hydra', '9.0.0'
 gem 'umichwrapper', github: 'mlibrary/umichwrapper', branch: 'master'
 
 # Active Fedora hack
-gem 'active-fedora', github: 'projecthydra/active_fedora', branch: 'issue_734'
+gem 'active-fedora', github: 'projecthydra/active_fedora'
 
 # rdf-tabular hack
 gem 'rdf-tabular', '0.0.1'
