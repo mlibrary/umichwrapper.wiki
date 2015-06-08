@@ -16,12 +16,9 @@ Gemfile:
 ```gemfile
 # Primary Hydra Dependency
 gem 'hydra', '9.0.0'
-# Pin slop to 3.x series for ruby 1.9.3 (jruby) compatibility
-gem 'slop', '< 4.0'
 
 # UMichwrapper
 gem 'umichwrapper', github: 'mlibrary/umichwrapper', branch: 'master'
-gem 'jruby-openssl'
 
 # Active Fedora hack
 gem 'active-fedora', github: 'projecthydra/active_fedora', branch: 'issue_734'
