@@ -6,8 +6,10 @@
 5. `bundle install --path=.bundle`
 6. `rails generate hydra:install` 
 7. Configure solr.yml, fedora.yml, and umich.yml.
-8. `bundle package --all` for warbler's sake.
-9. `bundle exec rake umich:start`
+8. `bundle exec rake umich:setup`
+8. Start a rails server on the port appropriate for your vhost.  (Until we move to unix sockets)
+    e.g. rails server --port 55501.  See the bottom of /etc/apache2/sites-enabled/quod_developers for the first three digits assigned to your uniquename.  Appending one of 01 through 05 to the three digits will yield a port which maps to your vhost on quod.lib.umich/demo01 - /demo05.
+
 
 Gemfile:
 ```gemfile
