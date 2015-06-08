@@ -8,6 +8,7 @@
 8. Configure solr.yml, fedora.yml, and umich.yml.
 9. `bundle exec rake umich:setup`
 10. Start a rails server on the port appropriate for your vhost.  (Until we move to unix sockets)
+
 *  _e.g. rails server --port 55501.  See the bottom of /etc/apache2/sites-enabled/quod_developers for the first three digits assigned to your uniquename.  Appending one of 01 through 05 to the three digits will yield a port which maps to your vhost on quod.lib.umich/demo01 - /demo05._
 
 
