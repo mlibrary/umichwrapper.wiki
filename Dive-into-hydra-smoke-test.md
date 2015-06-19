@@ -34,7 +34,7 @@ fedora.yml
 ```
 development:
   url: http://localhost:8080/tomcat/quod-dev/fedora/rest
-  base_path: /uniquename/dev
+  base_path: /uniquename-dev
 ```
 solr.yml
 ```
