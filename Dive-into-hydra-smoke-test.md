@@ -1,15 +1,16 @@
-1. Create new project and change directory into it.
+1. Create new rails project and change directory into it.
   1. `mkdir <project_name>`
   2. `cd <project_name>`
-  3. `bundle init .`
+  3. `bundle init`
   4. `echo "gem 'rails'" >> Gemfile`
   5. `bundle install --path=.bundle`
-  6. `rails new .`
+  6. `bundle exec rails new .`  Select 'y' when prompted to overwrite your Gemfile
 3. **Add /config to your .gitignore**
 4. Make the additions to the Gemfile (see below for copy/pastable)
-5. `bundle install --path=.bundle`
+5. Uncomment `#gem 'therubyracer', platforms: :ruby`
+5. `RUBYOPT=-rrubygems bundle install`
 6. `rails generate hydra:install` 
-7. Configure solr.yml and fedora.yml
+7. Configure solr.yml and fedora.yml (see below for templates)
 8. `bundle exec rake umich:setup`
 9. Start a rails server on the port appropriate for your vhost.  (Until we move to unix sockets)
 
@@ -33,6 +34,10 @@ gem 'devise'
 gem 'devise-guests', '~> 0.3'
 gem 'bcrypt'
 gem 'thread_safe'
+
+group :development do
+  gem 'rspec-rails'
+end
 ```
 
 fedora.yml
