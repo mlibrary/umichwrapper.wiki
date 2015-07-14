@@ -1,5 +1,10 @@
-1. Run `rails new <project name> --skip-bundle` otherwise you'll be prompted for you sudo pw 
-2. Change directory into your project directory.
+1. Create new project and change directory into it.
+  1. `mkdir <project_name>`
+  2. `cd <project_name>`
+  3. `bundle init .`
+  4. `echo "gem 'rails'" >> Gemfile`
+  5. `bundle install --path=.bundle`
+  6. `rails new .`
 3. **Add /config to your .gitignore**
 4. Make the additions to the Gemfile (see below for copy/pastable)
 5. `bundle install --path=.bundle`
@@ -33,7 +38,7 @@ gem 'thread_safe'
 fedora.yml
 ```
 development:
-  url: http://localhost:8080/tomcat/quod-dev/fedora/rest
+  url: http://localhost:8080/fedora/rest
   base_path: /uniquename-dev
 ```
 solr.yml
