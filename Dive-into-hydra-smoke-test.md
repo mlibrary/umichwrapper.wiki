@@ -25,6 +25,7 @@ gem 'hydra', '~> 9.0.0'
 # UMichwrapper
 gem 'umichwrapper', github: 'mlibrary/umichwrapper', branch: 'master'
 
+gem 'puma' # required for HTTP connections
 # Preemptively require gems so that rails generate hydra:install will complete.
 #   This is a vendorized gems issue with Bundle.with_clean_env
 gem 'orm_adapter'
